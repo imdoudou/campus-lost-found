@@ -1,0 +1,93 @@
+# =====================================================================
+#  公共配置 —— 所有环境共用
+# ---------------------------------------------------------------------
+#  可部署性约定（重要）：
+#  凡"上线时会变化"的配置项，一律写成 ${环境变量:本地默认值} 的形式。
+#  服务器上只需注入环境变量即可运行，不需要改代码、也不需要改本文件。
+#  完整环境变量清单见 deploy/README.md 与 deploy/.env.example
+#
+#  默认激活 dev 环境（本地开发）；服务器上设置
+#      SPRING_PROFILES_ACTIVE=prod
+#  即切换到生产配置（数据库账号、JWT 密钥等不再有默认值，缺失会启动失败，
+#  避免误用开发密码上线）。
+# =====================================================================
+server:
+  # 端口：云平台常通过 PORT/SERVER_PORT 注入，命令行 --server.port 优先级最高
+  port: ${SERVER_PORT:8080}
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: campus-lost-found
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 数据库连接：拆成 4 个变量，迁移数据库/换实例时只改变量
+    url: jdbc:mysql://${DB_HOST:127.0.0.1}:${DB_PORT:3306}/${DB_NAME:campus_lost_found}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:123456}
+    hikari:
+      # 连接池：小服务器可调小，云数据库可调大
+      maximum-pool-size: ${DB_POOL_MAX:10}
+      minimum-idle: ${DB_POOL_MIN:2}
+      connection-timeout: 10000
+      # 连接有效性检测，避免数据库重启后拿到失效连接
+      validation-timeout: 3000
+      keepalive-time: 60000
+  servlet:
+    multipart:
+      max-file-size: ${UPLOAD_MAX_FILE:5MB}
+      max-request-size: ${UPLOAD_MAX_REQUEST:20MB}
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    # 由各 profile 决定是否打印 SQL（dev 打印、prod 关闭）
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      table-underline: true
+    banner: false
+
+# 业务自定义配置
+campus:
+  jwt:
+    # 签名密钥：生产环境必须用环境变量覆盖，否则重启后令牌失效或存在伪造风险
+    secret: ${JWT_SECRET:campus-lost-found-jwt-secret-key-2026-javaweb-course-design}
+    # 令牌有效期（毫秒）：7 天
+    expire: ${JWT_EXPIRE:604800000}
+  upload:
+    # 图片存储目录（相对于服务运行目录；服务器上建议设为独立数据盘路径）
+    dir: ${UPLOAD_DIR:./uploads}
+    # 允许上传的图片类型
+    allow-types: image/jpeg,image/png,image/gif,image/webp
+    # 单文件大小上限（字节）5MB
+    max-size: 5242880
+  match:
+    # 候选匹配展示阈值
+    threshold: 60
+    # 候选结果返回条数上限
+    top-n: 10
+    # 权重（需满足四项之和为 1）
+    weight-category: 0.25
+    weight-place: 0.20
+    weight-time: 0.20
+    weight-desc: 0.20
+    weight-attr: 0.15
+  # 部署信息：仅用于健康检查/自检接口回显，便于运维确认当前跑的是哪套环境
+  deploy:
+    env-name: ${DEPLOY_ENV:local}
+    version: ${APP_VERSION:1.0.0}
+
+logging:
+  level:
+    com.campus.lostfound: debug

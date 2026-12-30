@@ -1,0 +1,69 @@
+# =====================================================================
+#  生产环境（服务器上使用：SPRING_PROFILES_ACTIVE=prod）
+# ---------------------------------------------------------------------
+#  设计原则：
+#   1. 数据库账号、口令、JWT 密钥**不提供默认值**。缺失时应用直接启动失败，
+#      而不是悄悄用开发密码跑起来——这是防止"用开发配置上线"的关键。
+#   2. 所有值都来自环境变量，部署时只改环境变量，不改代码。
+#   3. 关闭 SQL 打印，日志落到文件并按大小滚动，避免磁盘被写满。
+#
+#  启动示例：
+#     export SPRING_PROFILES_ACTIVE=prod
+#     export DB_HOST=10.0.0.12  DB_NAME=campus_lost_found
+#     export DB_USERNAME=clf_app DB_PASSWORD=******
+#     export JWT_SECRET=$(openssl rand -base64 48)
+#     java -jar lostfound-1.0.0.jar
+#  完整清单见 deploy/.env.example 与 deploy/README.md
+# =====================================================================
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST}:${DB_PORT:3306}/${DB_NAME}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=${DB_USE_SSL:false}&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_MAX:20}
+      minimum-idle: ${DB_POOL_MIN:5}
+      connection-timeout: 10000
+      # 云数据库闲置一段时间会断开连接，keepalive 可提前保活
+      keepalive-time: 60000
+
+mybatis-plus:
+  configuration:
+    # 生产环境不打印 SQL，省 IO 也避免日志里出现敏感数据
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+
+campus:
+  jwt:
+    # 必须注入；换密钥等于让所有已签发令牌立即失效
+    secret: ${JWT_SECRET}
+  upload:
+    dir: ${UPLOAD_DIR:/data/campus-lost-found/uploads}
+  deploy:
+    env-name: ${DEPLOY_ENV:prod}
+
+server:
+  # 反向代理（Nginx / 云负载均衡）后运行：从 X-Forwarded-* 还原真实客户端 IP 与协议，
+  # 否则操作日志里记录的 IP 全是 127.0.0.1
+  forward-headers-strategy: native
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/css,application/javascript
+  tomcat:
+    threads:
+      max: ${TOMCAT_MAX_THREADS:200}
+      min-spare: 10
+    # 上传图片 + 表单提交，连接超时给足
+    connection-timeout: 20000
+
+logging:
+  level:
+    root: info
+    com.campus.lostfound: info
+    org.springframework.web: warn
+  file:
+    name: ${LOG_FILE:./logs/campus-lost-found.log}
+  logback:
+    rollingpolicy:
+      max-file-size: 20MB
+      max-history: 14
+      total-size-cap: 500MB

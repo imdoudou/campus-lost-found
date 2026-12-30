@@ -1,0 +1,22 @@
+# =====================================================================
+#  本地开发环境（默认激活）
+#  特点：打印 SQL、日志级别 debug，方便调试；数据库等仍走 application.yml
+#  中的默认值（127.0.0.1:3306/campus_lost_found, root）。
+# ---------------------------------------------------------------------
+#  想改本机数据库又不想动代码：在下面覆盖，或设置环境变量
+#      DB_HOST / DB_PORT / DB_NAME / DB_USERNAME / DB_PASSWORD
+# =====================================================================
+logging:
+  level:
+    root: info
+    com.campus.lostfound: debug
+    com.campus.lostfound.mapper: debug
+
+mybatis-plus:
+  configuration:
+    # 开发时把执行的 SQL 打印到控制台，便于排查
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+campus:
+  deploy:
+    env-name: local
