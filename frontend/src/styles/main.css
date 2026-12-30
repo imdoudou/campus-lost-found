@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  /* 全站统一背景图，所有页面共用 */
+  --app-bg-image: url('../assets/campus-bg.jpg');
+  /* 玻璃卡片：半透明白 + 背景模糊，保证内容可读又不挡住背景 */
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.7);
+  --glass-shadow: 0 8px 26px rgba(28, 48, 74, 0.1);
+  --glass-blur: blur(14px) saturate(1.15);
+}
+
+html {
+  height: 100%;
+  background: #eef2f8;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  color: #1f2d3d;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/*
+ * 背景铺在最底层并固定（fixed），滚动或切换路由都不会移动，
+ * 上层是半透明白色渐变，用来压暗背景、保证文字对比度。
+ */
+body {
+  background-color: #eef2f8;
+  background-image:
+    linear-gradient(180deg,
+      rgba(246, 250, 253, 0.32) 0%,
+      rgba(241, 246, 252, 0.42) 45%,
+      rgba(233, 240, 249, 0.56) 100%),
+    var(--app-bg-image);
+  background-repeat: no-repeat, no-repeat;
+  background-position: center center, center center;
+  background-size: cover, cover;
+  background-attachment: fixed, fixed;
+}
+
+#app {
+  background: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #1f2d3d;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  padding-left: 10px;
+  border-left: 4px solid #409eff;
+  line-height: 1.2;
+}
+
+/*
+ * 全站卡片统一为“磨砂玻璃”：半透明白底 + 背景模糊。
+ * 透出一点背景但文字仍高对比，功能区域不会被背景干扰。
+ */
+.el-card {
+  --el-card-bg-color: var(--glass-bg);
+  --el-card-border-color: rgba(255, 255, 255, 0.7);
+  --el-card-border-radius: 12px;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+}
+
+.card {
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+/* 卡片内表格跟随卡片透明，避免出现突兀的纯白块 */
+.card .el-table,
+.el-card .el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: rgba(244, 247, 251, 0.72);
+}
+
+/*
+ * 固定列（fixed）需要一层自己的底：
+ * 表格内容透明后，横向滚动时下面的文字会从固定列透出来，造成重叠错觉。
+ * 用半透明白 + 背景模糊，既盖住滚动内容，又和玻璃卡片保持同色。
+ */
+.el-table .el-table-fixed-column--right,
+.el-table .el-table-fixed-column--left {
+  background: rgba(255, 255, 255, 0.72);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.muted {
+  color: #8a94a6;
+  font-size: 13px;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tag-hit {
+  display: inline-block;
+  padding: 1px 8px;
+  margin: 0 6px 6px 0;
+  border-radius: 10px;
+  font-size: 12px;
+  background: #fdecef;
+  color: #e4606d;
+  border: 1px solid #f7c6ce;
+}
+
+.tag-plain {
+  display: inline-block;
+  padding: 1px 8px;
+  margin: 0 6px 6px 0;
+  border-radius: 10px;
+  font-size: 12px;
+  background: #eef3fb;
+  color: #4a6fa5;
+  border: 1px solid #d3e0f3;
+}
+
+.score-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  font-weight: 700;
+  color: #e6a23c;
+}
+
+.score-badge .num {
+  font-size: 22px;
+}
+
+.type-lost {
+  background: #fdf0e8;
+  color: #d9803f;
+  border: 1px solid #f6d3b9;
+}
+
+.type-found {
+  background: #e9f6ed;
+  color: #3f9e63;
+  border: 1px solid #c2e5cf;
+}
+
+.chart-box {
+  width: 100%;
+  height: 320px;
+}
+
+.el-table .cell {
+  word-break: break-word;
+}
