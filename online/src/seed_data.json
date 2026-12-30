@@ -1,0 +1,1433 @@
+{
+ "sys_user": [
+  {
+   "id": 1,
+   "role": "ADMIN",
+   "email": "admin@campus.edu.cn",
+   "phone": "0731-88888888",
+   "status": 1,
+   "password": "$2a$10$MfRvzeTbcG8IrwuUQq8lfeeQgxdRTS0fci0WmW0wFjmYAJb/Cyj1u",
+   "username": "admin",
+   "real_name": "系统管理员",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 2,
+   "role": "USER",
+   "email": "wuzongyu@campus.edu.cn",
+   "phone": "13800001111",
+   "status": 1,
+   "password": "$2a$10$DG5koMAUniQfALJqz51V7Olhu/utgYwCatpDvpEfV3acl.KLZwqfq",
+   "username": "wuzongyu",
+   "real_name": "吴宗宇",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 3,
+   "role": "USER",
+   "email": "wangwenjie@campus.edu.cn",
+   "phone": "13800002222",
+   "status": 1,
+   "password": "$2a$10$DG5koMAUniQfALJqz51V7Olhu/utgYwCatpDvpEfV3acl.KLZwqfq",
+   "username": "wenwenjie",
+   "real_name": "王文杰",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 4,
+   "role": "USER",
+   "email": "caishenqi@campus.edu.cn",
+   "phone": "13800003333",
+   "status": 1,
+   "password": "$2a$10$DG5koMAUniQfALJqz51V7Olhu/utgYwCatpDvpEfV3acl.KLZwqfq",
+   "username": "caishenqi",
+   "real_name": "蔡沈奇",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 5,
+   "role": "USER",
+   "email": "xiexinbo@campus.edu.cn",
+   "phone": "13800004444",
+   "status": 1,
+   "password": "$2a$10$DG5koMAUniQfALJqz51V7Olhu/utgYwCatpDvpEfV3acl.KLZwqfq",
+   "username": "xiexinbo",
+   "real_name": "谢欣博",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  }
+ ],
+ "item_category": [
+  {
+   "id": 1,
+   "name": "证件卡类",
+   "sort": 1,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 2,
+   "name": "电子产品",
+   "sort": 2,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 3,
+   "name": "书籍教材",
+   "sort": 3,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 4,
+   "name": "钥匙挂件",
+   "sort": 4,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 5,
+   "name": "水杯餐具",
+   "sort": 5,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 6,
+   "name": "雨伞",
+   "sort": 6,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 7,
+   "name": "衣物鞋帽",
+   "sort": 7,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 8,
+   "name": "体育用品",
+   "sort": 8,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 9,
+   "name": "眼镜饰品",
+   "sort": 9,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 10,
+   "name": "其他",
+   "sort": 10,
+   "status": 1,
+   "create_time": "2026-10-13 10:27:11.000000"
+  }
+ ],
+ "item_tag": [
+  {
+   "id": 1,
+   "name": "黑色",
+   "sort": 1,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 2,
+   "name": "白色",
+   "sort": 2,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 3,
+   "name": "蓝色",
+   "sort": 3,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 4,
+   "name": "红色",
+   "sort": 4,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 5,
+   "name": "银色",
+   "sort": 5,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 6,
+   "name": "透明",
+   "sort": 6,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 7,
+   "name": "绿色",
+   "sort": 7,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 8,
+   "name": "灰色",
+   "sort": 8,
+   "status": 1,
+   "tag_group": "COLOR",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 9,
+   "name": "小米",
+   "sort": 1,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 10,
+   "name": "华为",
+   "sort": 2,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 11,
+   "name": "苹果",
+   "sort": 3,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 12,
+   "name": "联想",
+   "sort": 4,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 13,
+   "name": "罗技",
+   "sort": 5,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 14,
+   "name": "索尼",
+   "sort": 6,
+   "status": 1,
+   "tag_group": "BRAND",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 15,
+   "name": "图书馆",
+   "sort": 1,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 16,
+   "name": "食堂",
+   "sort": 2,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 17,
+   "name": "教学楼",
+   "sort": 3,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 18,
+   "name": "宿舍楼",
+   "sort": 4,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 19,
+   "name": "操场",
+   "sort": 5,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 20,
+   "name": "体育馆",
+   "sort": 6,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 21,
+   "name": "校门口",
+   "sort": 7,
+   "status": 1,
+   "tag_group": "SCENE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 22,
+   "name": "金属",
+   "sort": 1,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 23,
+   "name": "塑料",
+   "sort": 2,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 24,
+   "name": "皮质",
+   "sort": 3,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 25,
+   "name": "带挂绳",
+   "sort": 4,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 26,
+   "name": "有划痕",
+   "sort": 5,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 27,
+   "name": "有贴纸",
+   "sort": 6,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 28,
+   "name": "透明卡套",
+   "sort": 7,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 29,
+   "name": "保温",
+   "sort": 8,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 30,
+   "name": "折叠",
+   "sort": 9,
+   "status": 1,
+   "tag_group": "FEATURE",
+   "create_time": "2026-10-13 10:27:11.000000"
+  }
+ ],
+ "item_post": [
+  {
+   "id": 1,
+   "brand": "小米",
+   "color": "黑色",
+   "place": "图书馆三楼自习区",
+   "title": "黑色小米蓝牙耳机",
+   "status": "APPROVED",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": "Redmi Buds",
+   "post_type": "LOST",
+   "occur_time": "2026-10-08 15:30:00.000000",
+   "view_count": 34,
+   "category_id": 2,
+   "create_time": "2026-10-08 16:10:00.000000",
+   "description": "黑色小米蓝牙耳机一副，含充电盒。充电盒表面有一道划痕，右耳塞上贴有一枚卡通贴纸，丢失时连充电盒一起装在灰色布袋里。",
+   "update_time": "2026-10-13 10:27:43.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "右耳塞贴有卡通贴纸，充电盒左下角有划痕"
+  },
+  {
+   "id": 2,
+   "brand": null,
+   "color": "蓝色",
+   "place": "第二食堂一楼",
+   "title": "校园卡丢失（姓名王文杰）",
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-09 12:10:00.000000",
+   "view_count": 41,
+   "category_id": 1,
+   "create_time": "2026-10-09 12:40:00.000000",
+   "description": "校园卡一张，姓名王文杰，装在蓝色透明卡套里，卡套背面贴有便利贴。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "卡套背面贴有便利贴，学号尾号 2156"
+  },
+  {
+   "id": 3,
+   "brand": null,
+   "color": "银色",
+   "place": "教学楼A座305教室",
+   "title": "银色不锈钢保温杯",
+   "status": "APPROVED",
+   "contact": "13800003333",
+   "user_id": 4,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-07 18:00:00.000000",
+   "view_count": 25,
+   "category_id": 5,
+   "create_time": "2026-10-07 19:20:00.000000",
+   "description": "银色不锈钢保温杯，容量约 500ml，杯身底部有一处凹痕，杯盖是黑色塑料材质。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "杯身底部右侧有凹痕，杯盖内侧刻有名字首字母"
+  },
+  {
+   "id": 4,
+   "brand": null,
+   "color": null,
+   "place": "2号宿舍楼门口",
+   "title": "一串钥匙丢失（含蓝色挂绳）",
+   "status": "APPROVED",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-10 08:20:00.000000",
+   "view_count": 18,
+   "category_id": 4,
+   "create_time": "2026-10-10 08:50:00.000000",
+   "description": "一串钥匙，共 4 把，带有一个蓝色挂绳，其中一把是小锁的钥匙。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "共 4 把钥匙，含一把小锁钥匙，挂绳是蓝色"
+  },
+  {
+   "id": 5,
+   "brand": null,
+   "color": null,
+   "place": "教学楼B座201",
+   "title": "线性代数教材",
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-09-28 10:00:00.000000",
+   "view_count": 12,
+   "category_id": 3,
+   "create_time": "2026-09-28 11:00:00.000000",
+   "description": "《线性代数》教材，封面有折角，内页有铅笔笔记。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": null
+  },
+  {
+   "id": 6,
+   "brand": null,
+   "color": "黑色",
+   "place": "图书馆门口",
+   "title": "黑色雨伞丢失",
+   "status": "PENDING",
+   "contact": "13800003333",
+   "user_id": 4,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-11 19:30:00.000000",
+   "view_count": 0,
+   "category_id": 6,
+   "create_time": "2026-10-11 20:00:00.000000",
+   "description": "黑色长柄雨伞，伞柄为木质弯柄。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": null,
+   "secret_feature": "伞柄为木质弯柄"
+  },
+  {
+   "id": 7,
+   "brand": "联想",
+   "color": null,
+   "place": "第一教学楼自习室",
+   "title": "联想笔记本充电器",
+   "status": "WITHDRAWN",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": "65W",
+   "post_type": "LOST",
+   "occur_time": "2026-10-05 21:00:00.000000",
+   "view_count": 9,
+   "category_id": 2,
+   "create_time": "2026-10-05 21:30:00.000000",
+   "description": "联想笔记本原装充电器，65W，线材有轻微磨损。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": null,
+   "secret_feature": null
+  },
+  {
+   "id": 8,
+   "brand": null,
+   "color": "黑色",
+   "place": "东区操场看台",
+   "title": "黑框近视眼镜",
+   "status": "APPROVED",
+   "contact": "13800004444",
+   "user_id": 5,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-06 17:00:00.000000",
+   "view_count": 15,
+   "category_id": 9,
+   "create_time": "2026-10-06 17:40:00.000000",
+   "description": "黑色细框近视眼镜，度数约 400 度，配灰色眼镜盒。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "镜腿内侧印有度数标记 400"
+  },
+  {
+   "id": 9,
+   "brand": null,
+   "color": "蓝色",
+   "place": "第三教学楼",
+   "title": "蓝色折叠伞丢失",
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": null,
+   "post_type": "LOST",
+   "occur_time": "2026-10-09 18:00:00.000000",
+   "view_count": 11,
+   "category_id": 6,
+   "create_time": "2026-10-09 18:30:00.000000",
+   "description": "蓝色三折折叠伞，伞面印有校徽图案。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "伞面印有校徽图案"
+  },
+  {
+   "id": 10,
+   "brand": "小米",
+   "color": "黑色",
+   "place": "图书馆三楼自习区",
+   "title": "捡到黑色小米蓝牙耳机",
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": "Redmi Buds",
+   "post_type": "FOUND",
+   "occur_time": "2026-10-08 17:40:00.000000",
+   "view_count": 46,
+   "category_id": 2,
+   "create_time": "2026-10-08 18:00:00.000000",
+   "description": "在图书馆三楼自习区捡到黑色小米蓝牙耳机一副，含充电盒，充电盒表面有划痕。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "右耳塞贴有一枚卡通贴纸"
+  },
+  {
+   "id": 11,
+   "brand": null,
+   "color": "蓝色",
+   "place": "第二食堂一楼",
+   "title": "拾到校园卡一张（蓝色卡套）",
+   "status": "APPROVED",
+   "contact": "0731-88888888",
+   "user_id": 1,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-09 13:00:00.000000",
+   "view_count": 38,
+   "category_id": 1,
+   "create_time": "2026-10-09 13:20:00.000000",
+   "description": "在第二食堂一楼拾到校园卡一张，装在蓝色透明卡套内，卡套背面贴有便利贴。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "CLAIMED",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "卡套背面贴有便利贴"
+  },
+  {
+   "id": 12,
+   "brand": null,
+   "color": "银色",
+   "place": "教学楼A座",
+   "title": "捡到银色保温杯",
+   "status": "APPROVED",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-09 09:00:00.000000",
+   "view_count": 29,
+   "category_id": 5,
+   "create_time": "2026-10-09 09:30:00.000000",
+   "description": "在教室课桌里捡到银色不锈钢保温杯一个，杯身底部有凹痕，杯盖为黑色。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "杯身底部右侧有凹痕"
+  },
+  {
+   "id": 13,
+   "brand": null,
+   "color": null,
+   "place": "2号宿舍楼",
+   "title": "捡到钥匙一串",
+   "status": "APPROVED",
+   "contact": "13800003333",
+   "user_id": 4,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-10 09:00:00.000000",
+   "view_count": 21,
+   "category_id": 4,
+   "create_time": "2026-10-10 09:20:00.000000",
+   "description": "在宿舍楼门口捡到钥匙一串，共 4 把，带有蓝色挂绳。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "共 4 把，含一把小锁钥匙"
+  },
+  {
+   "id": 14,
+   "brand": null,
+   "color": null,
+   "place": "教学楼C座",
+   "title": "捡到高等数学教材",
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-11 14:00:00.000000",
+   "view_count": 19,
+   "category_id": 3,
+   "create_time": "2026-10-11 14:30:00.000000",
+   "description": "在教学楼捡到《高等数学》教材一本，扉页写有名字。",
+   "update_time": "2026-10-13 11:55:57.000000",
+   "claim_status": "CLAIMED",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "扉页写有名字"
+  },
+  {
+   "id": 15,
+   "brand": null,
+   "color": "黑色",
+   "place": "图书馆门口",
+   "title": "捡到黑色雨伞",
+   "status": "APPROVED",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-08 20:00:00.000000",
+   "view_count": 23,
+   "category_id": 6,
+   "create_time": "2026-10-08 20:20:00.000000",
+   "description": "在图书馆门口捡到黑色长柄雨伞一把。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "伞柄为木质弯柄"
+  },
+  {
+   "id": 16,
+   "brand": "华为",
+   "color": "黑色",
+   "place": "图书馆三楼",
+   "title": "捡到黑色无线耳机",
+   "status": "APPROVED",
+   "contact": "13800003333",
+   "user_id": 4,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-08 16:00:00.000000",
+   "view_count": 19,
+   "category_id": 2,
+   "create_time": "2026-10-08 16:30:00.000000",
+   "description": "在图书馆捡到黑色无线耳机充电盒一个，品牌为华为。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "充电盒背面印有品牌标识"
+  },
+  {
+   "id": 17,
+   "brand": null,
+   "color": "黑色",
+   "place": "东区操场看台",
+   "title": "捡到黑框眼镜一副",
+   "status": "APPROVED",
+   "contact": "13800004444",
+   "user_id": 5,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-06 19:00:00.000000",
+   "view_count": 13,
+   "category_id": 9,
+   "create_time": "2026-10-06 19:30:00.000000",
+   "description": "在东区操场看台捡到黑色边框眼镜一副，配灰色眼镜盒。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "镜腿内侧印有度数标记"
+  },
+  {
+   "id": 18,
+   "brand": null,
+   "color": "蓝色",
+   "place": "第三教学楼",
+   "title": "捡到蓝色折叠伞",
+   "status": "CLOSED",
+   "contact": "13800001111",
+   "user_id": 2,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-09 20:00:00.000000",
+   "view_count": 27,
+   "category_id": 6,
+   "create_time": "2026-10-09 20:20:00.000000",
+   "description": "在第三教学楼捡到蓝色三折折叠伞一把，伞面印有校徽图案。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "FINISHED",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "伞面印有校徽图案"
+  },
+  {
+   "id": 19,
+   "brand": null,
+   "color": "透明",
+   "place": "体育馆",
+   "title": "捡到透明塑料水杯",
+   "status": "PENDING",
+   "contact": "13800002222",
+   "user_id": 3,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-12 15:00:00.000000",
+   "view_count": 0,
+   "category_id": 10,
+   "create_time": "2026-10-12 15:30:00.000000",
+   "description": "在体育馆捡到透明塑料水杯一个。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": null,
+   "secret_feature": null
+  },
+  {
+   "id": 20,
+   "brand": null,
+   "color": "黑色",
+   "place": "体育馆",
+   "title": "捡到羽毛球拍一支",
+   "status": "APPROVED",
+   "contact": "13800003333",
+   "user_id": 4,
+   "model_no": null,
+   "post_type": "FOUND",
+   "occur_time": "2026-10-05 16:00:00.000000",
+   "view_count": 8,
+   "category_id": 8,
+   "create_time": "2026-10-05 16:30:00.000000",
+   "description": "在体育馆捡到黑色羽毛球拍一支，拍柄缠有白色手胶。",
+   "update_time": "2026-10-13 10:27:11.000000",
+   "claim_status": "NONE",
+   "audit_opinion": "信息完整，审核通过",
+   "secret_feature": "拍柄缠有白色手胶"
+  }
+ ],
+ "item_tag_rel": [
+  {
+   "id": 1,
+   "tag_id": 1,
+   "post_id": 1
+  },
+  {
+   "id": 2,
+   "tag_id": 9,
+   "post_id": 1
+  },
+  {
+   "id": 3,
+   "tag_id": 15,
+   "post_id": 1
+  },
+  {
+   "id": 4,
+   "tag_id": 26,
+   "post_id": 1
+  },
+  {
+   "id": 5,
+   "tag_id": 27,
+   "post_id": 1
+  },
+  {
+   "id": 6,
+   "tag_id": 3,
+   "post_id": 2
+  },
+  {
+   "id": 7,
+   "tag_id": 16,
+   "post_id": 2
+  },
+  {
+   "id": 8,
+   "tag_id": 28,
+   "post_id": 2
+  },
+  {
+   "id": 9,
+   "tag_id": 5,
+   "post_id": 3
+  },
+  {
+   "id": 10,
+   "tag_id": 17,
+   "post_id": 3
+  },
+  {
+   "id": 11,
+   "tag_id": 22,
+   "post_id": 3
+  },
+  {
+   "id": 12,
+   "tag_id": 29,
+   "post_id": 3
+  },
+  {
+   "id": 13,
+   "tag_id": 18,
+   "post_id": 4
+  },
+  {
+   "id": 14,
+   "tag_id": 22,
+   "post_id": 4
+  },
+  {
+   "id": 15,
+   "tag_id": 25,
+   "post_id": 4
+  },
+  {
+   "id": 16,
+   "tag_id": 17,
+   "post_id": 5
+  },
+  {
+   "id": 17,
+   "tag_id": 1,
+   "post_id": 6
+  },
+  {
+   "id": 18,
+   "tag_id": 15,
+   "post_id": 6
+  },
+  {
+   "id": 19,
+   "tag_id": 9,
+   "post_id": 7
+  },
+  {
+   "id": 20,
+   "tag_id": 12,
+   "post_id": 7
+  },
+  {
+   "id": 21,
+   "tag_id": 1,
+   "post_id": 8
+  },
+  {
+   "id": 22,
+   "tag_id": 19,
+   "post_id": 8
+  },
+  {
+   "id": 23,
+   "tag_id": 3,
+   "post_id": 9
+  },
+  {
+   "id": 24,
+   "tag_id": 30,
+   "post_id": 9
+  },
+  {
+   "id": 25,
+   "tag_id": 1,
+   "post_id": 10
+  },
+  {
+   "id": 26,
+   "tag_id": 9,
+   "post_id": 10
+  },
+  {
+   "id": 27,
+   "tag_id": 15,
+   "post_id": 10
+  },
+  {
+   "id": 28,
+   "tag_id": 26,
+   "post_id": 10
+  },
+  {
+   "id": 29,
+   "tag_id": 27,
+   "post_id": 10
+  },
+  {
+   "id": 30,
+   "tag_id": 3,
+   "post_id": 11
+  },
+  {
+   "id": 31,
+   "tag_id": 16,
+   "post_id": 11
+  },
+  {
+   "id": 32,
+   "tag_id": 28,
+   "post_id": 11
+  },
+  {
+   "id": 33,
+   "tag_id": 5,
+   "post_id": 12
+  },
+  {
+   "id": 34,
+   "tag_id": 17,
+   "post_id": 12
+  },
+  {
+   "id": 35,
+   "tag_id": 22,
+   "post_id": 12
+  },
+  {
+   "id": 36,
+   "tag_id": 29,
+   "post_id": 12
+  },
+  {
+   "id": 37,
+   "tag_id": 18,
+   "post_id": 13
+  },
+  {
+   "id": 38,
+   "tag_id": 22,
+   "post_id": 13
+  },
+  {
+   "id": 39,
+   "tag_id": 25,
+   "post_id": 13
+  },
+  {
+   "id": 40,
+   "tag_id": 17,
+   "post_id": 14
+  },
+  {
+   "id": 41,
+   "tag_id": 1,
+   "post_id": 15
+  },
+  {
+   "id": 42,
+   "tag_id": 15,
+   "post_id": 15
+  },
+  {
+   "id": 43,
+   "tag_id": 1,
+   "post_id": 16
+  },
+  {
+   "id": 44,
+   "tag_id": 10,
+   "post_id": 16
+  },
+  {
+   "id": 45,
+   "tag_id": 15,
+   "post_id": 16
+  },
+  {
+   "id": 46,
+   "tag_id": 1,
+   "post_id": 17
+  },
+  {
+   "id": 47,
+   "tag_id": 19,
+   "post_id": 17
+  },
+  {
+   "id": 48,
+   "tag_id": 3,
+   "post_id": 18
+  },
+  {
+   "id": 49,
+   "tag_id": 30,
+   "post_id": 18
+  },
+  {
+   "id": 50,
+   "tag_id": 6,
+   "post_id": 19
+  },
+  {
+   "id": 51,
+   "tag_id": 20,
+   "post_id": 19
+  },
+  {
+   "id": 52,
+   "tag_id": 1,
+   "post_id": 20
+  },
+  {
+   "id": 53,
+   "tag_id": 20,
+   "post_id": 20
+  },
+  {
+   "id": 54,
+   "tag_id": 23,
+   "post_id": 20
+  }
+ ],
+ "item_image": [],
+ "claim_application": [
+  {
+   "id": 1,
+   "status": "APPROVED",
+   "contact": "13800002222",
+   "post_id": 11,
+   "audit_time": "2026-10-09 16:20:00.000000",
+   "auditor_id": 1,
+   "create_time": "2026-10-09 15:00:00.000000",
+   "verify_desc": "这张卡是我的，姓名王文杰，卡套背面贴有一张便利贴，学号尾号是 2156。",
+   "applicant_id": 3,
+   "audit_opinion": "核验信息与发布者保留的特征一致，同意认领，请携带学生证到信息楼一楼服务台交接。"
+  },
+  {
+   "id": 2,
+   "status": "APPROVED",
+   "contact": "13800001111",
+   "post_id": 14,
+   "audit_time": "2026-10-13 11:55:57.000000",
+   "auditor_id": 1,
+   "create_time": "2026-10-11 16:00:00.000000",
+   "verify_desc": "这本教材可能是我的，扉页上写的是我的名字，书里还有我做的笔记。",
+   "applicant_id": 2,
+   "audit_opinion": ""
+  },
+  {
+   "id": 3,
+   "status": "FINISHED",
+   "contact": "13800002222",
+   "post_id": 18,
+   "audit_time": "2026-10-10 15:00:00.000000",
+   "auditor_id": 1,
+   "create_time": "2026-10-10 09:00:00.000000",
+   "verify_desc": "蓝色折叠伞是我的，伞面印有校徽，伞骨有一处小损伤。",
+   "applicant_id": 3,
+   "audit_opinion": "核验一致，已完成交接归还。"
+  },
+  {
+   "id": 4,
+   "status": "REJECTED",
+   "contact": "13800004444",
+   "post_id": 15,
+   "audit_time": "2026-10-09 11:30:00.000000",
+   "auditor_id": 1,
+   "create_time": "2026-10-09 10:00:00.000000",
+   "verify_desc": "这把黑色雨伞应该是我的。",
+   "applicant_id": 5,
+   "audit_opinion": "申请人无法提供伞柄等关键特征描述，核验不通过，暂不认定为同一物品。"
+  },
+  {
+   "id": 5,
+   "status": "CANCELED",
+   "contact": "13800002222",
+   "post_id": 16,
+   "audit_time": null,
+   "auditor_id": null,
+   "create_time": "2026-10-09 09:00:00.000000",
+   "verify_desc": "耳机是我的。",
+   "applicant_id": 3,
+   "audit_opinion": null
+  }
+ ],
+ "clue_record": [
+  {
+   "id": 1,
+   "contact": "13800004444",
+   "content": "10 月 8 日下午我在图书馆三楼靠窗第三排看到一个灰色布袋，好像里面装了充电盒，可以问问值班老师。",
+   "post_id": 1,
+   "user_id": 5,
+   "create_time": "2026-10-09 08:30:00.000000"
+  },
+  {
+   "id": 2,
+   "contact": "13800002222",
+   "content": "10 月 10 日早上我在 2 号宿舍楼门口看到一串钥匙，已经被宿舍管理员收走了，建议去值班室问问。",
+   "post_id": 4,
+   "user_id": 3,
+   "create_time": "2026-10-10 10:00:00.000000"
+  }
+ ],
+ "match_record": [
+  {
+   "id": 1,
+   "score": 91.4,
+   "detail": "总分91.40（类别100.0/地点100.0/时间100.0/描述57.0/属性100.0；文字28.3/标签100.0）；共同标签：黑色、小米、图书馆、有划痕、有贴纸",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "lost_post_id": 1,
+   "found_post_id": 10
+  },
+  {
+   "id": 2,
+   "score": 90.06,
+   "detail": "总分90.06（类别100.0/地点100.0/时间100.0/描述70.9/属性72.5；文字51.5/标签100.0）；共同标签：食堂、蓝色、透明卡套",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "lost_post_id": 2,
+   "found_post_id": 11
+  },
+  {
+   "id": 3,
+   "score": 77.08,
+   "detail": "总分77.08（类别100.0/地点85.0/时间60.0/描述61.0/属性72.5；文字35.0/标签100.0）；共同标签：金属、教学楼、银色、保温",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "lost_post_id": 3,
+   "found_post_id": 12
+  },
+  {
+   "id": 4,
+   "score": 80.4,
+   "detail": "总分80.40（类别100.0/地点85.0/时间100.0/描述54.5/属性50.0；文字24.1/标签100.0）；共同标签：金属、宿舍楼、带挂绳",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "lost_post_id": 4,
+   "found_post_id": 13
+  },
+  {
+   "id": 5,
+   "score": 86.68,
+   "detail": "总分86.68（类别100.0/地点100.0/时间100.0/描述54.0/属性72.5；文字23.3/标签100.0）；共同标签：黑色、操场",
+   "create_time": "2026-10-13 10:27:11.000000",
+   "lost_post_id": 8,
+   "found_post_id": 17
+  }
+ ],
+ "match_ground_truth": [
+  {
+   "id": 1,
+   "label": 1,
+   "remark": "高匹配：类别、地点、时间、标签与描述基本一致",
+   "lost_post_id": 1,
+   "found_post_id": 10
+  },
+  {
+   "id": 2,
+   "label": 1,
+   "remark": "高匹配：校园卡特征与卡套细节一致",
+   "lost_post_id": 2,
+   "found_post_id": 11
+  },
+  {
+   "id": 3,
+   "label": 1,
+   "remark": "高匹配：保温杯特征一致，拾获时间相隔约 1.6 天",
+   "lost_post_id": 3,
+   "found_post_id": 12
+  },
+  {
+   "id": 4,
+   "label": 1,
+   "remark": "中高匹配：钥匙串数量与挂绳一致，颜色/品牌字段缺失",
+   "lost_post_id": 4,
+   "found_post_id": 13
+  },
+  {
+   "id": 5,
+   "label": 1,
+   "remark": "高匹配：眼镜款式、地点、时间接近",
+   "lost_post_id": 8,
+   "found_post_id": 17
+  },
+  {
+   "id": 6,
+   "label": 0,
+   "remark": "低匹配：类别相同但物品不同，时间相隔 13 天、地点不同楼栋",
+   "lost_post_id": 5,
+   "found_post_id": 14
+  },
+  {
+   "id": 7,
+   "label": 0,
+   "remark": "低匹配：类别不兼容（耳机 vs 雨伞），仅颜色与场景相近",
+   "lost_post_id": 1,
+   "found_post_id": 15
+  },
+  {
+   "id": 8,
+   "label": 0,
+   "remark": "属性冲突：同为黑色耳机，但品牌不同（小米 vs 华为），应为不同物品",
+   "lost_post_id": 1,
+   "found_post_id": 16
+  },
+  {
+   "id": 9,
+   "label": 0,
+   "remark": "低匹配：类别完全不同（证件 vs 电子产品）",
+   "lost_post_id": 2,
+   "found_post_id": 10
+  },
+  {
+   "id": 10,
+   "label": 0,
+   "remark": "低匹配：类别不兼容（水杯 vs 钥匙）",
+   "lost_post_id": 3,
+   "found_post_id": 13
+  },
+  {
+   "id": 11,
+   "label": 0,
+   "remark": "低匹配：类别不兼容（书籍 vs 水杯）",
+   "lost_post_id": 5,
+   "found_post_id": 12
+  }
+ ],
+ "notification": [
+  {
+   "id": 1,
+   "type": "AUDIT",
+   "title": "您的失物信息已通过审核",
+   "biz_id": 1,
+   "content": "您发布的「黑色小米蓝牙耳机」已通过审核，现已进入公开列表并参与候选匹配。",
+   "is_read": 1,
+   "user_id": 2,
+   "create_time": "2026-10-08 16:20:00.000000"
+  },
+  {
+   "id": 2,
+   "type": "MATCH",
+   "title": "发现 1 条高相似候选记录",
+   "biz_id": 10,
+   "content": "系统为「黑色小米蓝牙耳机」推荐了一条匹配度很高的招领记录，点击查看详情。",
+   "is_read": 0,
+   "user_id": 2,
+   "create_time": "2026-10-08 18:05:00.000000"
+  },
+  {
+   "id": 3,
+   "type": "CLAIM",
+   "title": "您提交的认领申请已通过",
+   "biz_id": 11,
+   "content": "您对招领记录「拾到校园卡一张（蓝色卡套）」的认领申请已通过审核，请尽快完成交接。",
+   "is_read": 0,
+   "user_id": 3,
+   "create_time": "2026-10-09 16:20:00.000000"
+  },
+  {
+   "id": 4,
+   "type": "AUDIT",
+   "title": "您的失物信息已通过审核",
+   "biz_id": 2,
+   "content": "您发布的「校园卡丢失（姓名王文杰）」已通过审核。",
+   "is_read": 1,
+   "user_id": 3,
+   "create_time": "2026-10-09 12:50:00.000000"
+  },
+  {
+   "id": 5,
+   "type": "SYSTEM",
+   "title": "欢迎使用校园失物招领平台",
+   "biz_id": null,
+   "content": "发布信息时请尽量完善物品标签与特征描述，标签越完整，匹配推荐越准确。",
+   "is_read": 0,
+   "user_id": 4,
+   "create_time": "2026-10-01 09:00:00.000000"
+  },
+  {
+   "id": 6,
+   "type": "CLAIM",
+   "title": "认领申请已通过",
+   "biz_id": 14,
+   "content": "您对招领记录「捡到高等数学教材」的认领申请已通过审核，请尽快完成物品交接。",
+   "is_read": 0,
+   "user_id": 2,
+   "create_time": "2026-10-13 11:55:57.000000"
+  }
+ ],
+ "operation_log": [
+  {
+   "id": 1,
+   "ip": "127.0.0.1",
+   "action": "AUDIT_PASS",
+   "detail": "审核通过失物信息「黑色小米蓝牙耳机」",
+   "target_id": 1,
+   "create_time": "2026-10-08 16:20:00.000000",
+   "operator_id": 1,
+   "target_type": "ITEM_POST",
+   "operator_name": "admin"
+  },
+  {
+   "id": 2,
+   "ip": "127.0.0.1",
+   "action": "AUDIT_PASS",
+   "detail": "审核通过招领信息「捡到黑色小米蓝牙耳机」",
+   "target_id": 10,
+   "create_time": "2026-10-08 18:02:00.000000",
+   "operator_id": 1,
+   "target_type": "ITEM_POST",
+   "operator_name": "admin"
+  },
+  {
+   "id": 3,
+   "ip": "127.0.0.1",
+   "action": "CLAIM_APPROVE",
+   "detail": "通过认领申请（记录 11）",
+   "target_id": 1,
+   "create_time": "2026-10-09 16:20:00.000000",
+   "operator_id": 1,
+   "target_type": "CLAIM",
+   "operator_name": "admin"
+  },
+  {
+   "id": 4,
+   "ip": "127.0.0.1",
+   "action": "CLAIM_REJECT",
+   "detail": "驳回认领申请（记录 15），核验信息不足",
+   "target_id": 4,
+   "create_time": "2026-10-09 11:30:00.000000",
+   "operator_id": 1,
+   "target_type": "CLAIM",
+   "operator_name": "admin"
+  },
+  {
+   "id": 5,
+   "ip": "127.0.0.1",
+   "action": "CLAIM_FINISH",
+   "detail": "确认归还完成（记录 18）",
+   "target_id": 3,
+   "create_time": "2026-10-10 15:00:00.000000",
+   "operator_id": 1,
+   "target_type": "CLAIM",
+   "operator_name": "admin"
+  },
+  {
+   "id": 6,
+   "ip": "127.0.0.1",
+   "action": "CLAIM_APPROVE",
+   "detail": "通过认领申请（记录 14）",
+   "target_id": 2,
+   "create_time": "2026-10-13 11:55:57.000000",
+   "operator_id": 1,
+   "target_type": "CLAIM",
+   "operator_name": "admin"
+  }
+ ],
+ "announcement": [
+  {
+   "id": 1,
+   "title": "关于校园失物招领平台试运行的通知",
+   "status": 1,
+   "content": "校园失物招领平台现已开放试运行。请在发布失物或招领信息时，尽量完整填写物品类别、颜色、品牌、地点、时间以及物品标签，以便系统进行特征匹配推荐。认领物品时需提供能够证明归属的核验信息，经审核并完成交接后方可领取。",
+   "admin_id": 1,
+   "create_time": "2026-10-01 09:00:00.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 2,
+   "title": "认领核验注意事项",
+   "status": 1,
+   "content": "为避免误领，发布者可保留部分不公开的特殊特征作为核验依据。认领人提交申请时请如实描述该特征，核验不一致的申请将被驳回。请勿在公开描述中填写完整学号、身份证号等敏感信息。",
+   "admin_id": 1,
+   "create_time": "2026-10-06 10:00:00.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  },
+  {
+   "id": 3,
+   "title": "关于图书馆失物集中清理的通知",
+   "status": 1,
+   "content": "本学期图书馆将每月对滞留物品进行集中清理，清理前 3 天会在平台公告。请有物品遗失的同学及时在平台发布失物信息或查看招领列表。",
+   "admin_id": 1,
+   "create_time": "2026-10-10 15:00:00.000000",
+   "update_time": "2026-10-13 10:27:11.000000"
+  }
+ ]
+}

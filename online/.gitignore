@@ -1,0 +1,10 @@
+# 依赖
+node_modules/
+
+# 运行期数据（首次启动由 src/seed_data.json 自动重建）
+data/
+uploads/
+
+# 日志与临时文件
+*.log
+.DS_Store

@@ -1,0 +1,1 @@
+import{F as e}from"./index-DIZBz_-Q.js";function t(r){return!r||typeof r!="string"?"":/^(https?:|blob:|data:)/i.test(r)?r:r.startsWith("/")?e+r:r}function s(r){return Array.isArray(r)?r.map(t):[]}export{s as a,t as r};
